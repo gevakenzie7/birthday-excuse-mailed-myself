@@ -18,6 +18,7 @@ assert ENTRY.index("Tuesday") < ENTRY.index("Wednesday")
 assert "'sorry this is late'" in ENTRY, "prepared card makes it worse"
 assert ENTRY.endswith("mailed it to myself."), "sting stays last"
 assert ENTRY.count("card") == 1, "one card, one mechanism"
+assert ENTRY.count("Dave") == 1 and "myself" in ENTRY, "sender, not Dave, got it"
 
 
 def main() -> None:
